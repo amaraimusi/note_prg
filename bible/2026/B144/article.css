@@ -1,0 +1,47 @@
+* { box-sizing: border-box; }
+html { overflow-wrap: anywhere; }
+body {
+  margin: 0;
+  background: #f4f2e9;
+  color: #243a32;
+  font-family: "Noto Sans Bengali", "Yu Gothic", Meiryo, sans-serif;
+  line-height: 1.95;
+}
+a { color: #25644f; text-underline-offset: .22em; }
+a:hover { color: #904d27; }
+a:focus-visible { outline: 3px solid #95652f; outline-offset: 4px; }
+.wrap { max-width: 1060px; margin: auto; padding: 24px; }
+nav, .page-footer { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.article-header { max-width: 860px; padding: 48px 0 28px; }
+.meta { margin: 0; color: #6b5941; font-size: .9rem; }
+h1 { margin: .35em 0 0; font-size: clamp(1.8rem, 4.2vw, 3rem); line-height: 1.45; }
+.hero { margin: 0 0 32px; }
+.hero img { display: block; width: 100%; height: auto; max-height: 440px; object-fit: contain; background: #29251f; border-radius: 8px; }
+.layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 32px; }
+aside { align-self: start; position: sticky; top: 24px; border-top: 2px solid #a78b53; font-size: .9rem; }
+aside h2 { font-size: 1rem; }
+aside ol { padding-inline-start: 1.5em; }
+aside li { margin: .65em 0; }
+article { background: #fffef9; border: 1px solid #dce2d5; border-radius: 8px; padding: 36px; }
+article section + section { margin-top: 2.5em; }
+article h2 { margin: 0 0 1em; border-bottom: 1px solid #dce2d5; padding-bottom: .55em; font-size: 1.45rem; line-height: 1.6; }
+article p { margin: 0 0 1.15em; }
+article section { scroll-margin-top: 20px; }
+.thought-flow, blockquote { margin: 1.5em 0; padding: 16px 22px; background: #edf2e9; border-left: 4px solid #87976e; }
+.thought-flow h3, .thought-flow ol { margin: 0; }
+.thought-flow ol { padding-inline-start: 1.5em; }
+blockquote cite { font-style: normal; }
+.page-footer { margin: 32px 0 12px; }
+@media (max-width: 760px) {
+  .wrap { padding: 18px; }
+  .article-header { padding-top: 32px; }
+  .layout { display: block; }
+  aside { position: static; margin-bottom: 24px; }
+  article { padding: 22px 18px; }
+}
+@media print {
+  body { background: white; }
+  .layout { display: block; }
+  nav, aside, .page-footer { display: none; }
+  article { padding: 0; border: 0; }
+}
