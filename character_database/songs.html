@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>歌動画一覧 | 歌動画の図鑑</title><link rel="stylesheet" href="style.css"></head>
+<body><header><nav aria-label="図鑑"><a href="index.html">キャラクター図鑑</a><a href="songs.html">歌動画一覧</a></nav></header>
+<main><h1>歌動画一覧</h1><label for="query">絞り込み</label>
+<input id="query" type="search" autocomplete="off"><p id="count" aria-live="polite"></p>
+<div class="grid"><article><a href="song-a003.html"><img src="images/song-a003.png" alt="機械仕掛けの猫"><div><h2>機械仕掛けの猫</h2></div></a><div>猫の歌</div></article><article><a href="song-a005.html"><img src="images/song-a005.png" alt="南の大王ダイオウイカ"><div><h2>南の大王ダイオウイカ</h2></div></a><div>グルーヴ感のあるダイオウイカの歌</div></article><article><a href="song-a007.html"><img src="images/song-a007.png" alt="Tap Tap Rain"><div><h2>Tap Tap Rain</h2></div></a><div>カエル紳士のミッドナイトダンスの歌</div></article><article><a href="song-a046.html"><img src="images/song-a046.png" alt="猫カーニャ"><div><h2>猫カーニャ</h2></div></a><div>ニャーニャー響く真夜中のサンバ</div></article></div><script>
+const cards = [...document.querySelectorAll("article")];
+const query = document.querySelector("#query");
+const count = document.querySelector("#count");
+function filter() {
+  const term = query.value.normalize("NFKC").toLocaleLowerCase().trim();
+  for (const card of cards) {
+    card.hidden = !card.textContent.normalize("NFKC").toLocaleLowerCase().includes(term);
+  }
+  count.textContent = cards.filter(card => !card.hidden).length + "件";
+}
+query.addEventListener("input", filter);
+filter();
+</script></main></body></html>
