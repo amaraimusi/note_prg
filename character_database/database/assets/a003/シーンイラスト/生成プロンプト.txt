@@ -1,0 +1,88 @@
+生成方法：組み込み image_gen。各画像を個別生成。
+参照画像：E:/backup_kenji/mov/amaraimusi_no_utabako/a003/登場キャラクター/548cce48-be16-4d60-9ad7-19ddb606663a.png
+
+共通プロンプト
+Use case: illustration-story. Create one finished cinematic music-video illustration, exact 16:9 landscape 1536x864. Reference image is character identity and rendering style reference, NOT a composition to repeat. Preserve this small damaged robot cat: rounded scratched silver face, triangular metal ears with exposed wires, amber glass eyes, segmented dark metal body and tail, exposed brass gears, small amber chest light. Highly detailed cinematic painterly CGI realism. Profoundly sad restrained cyberpunk world, rain, blue-black shadows, sparse cyan violet neon, amber warmth. Vary camera composition for narrative. No text, lyrics, borders, watermarks, panels, collage. Leave lower 15 percent visually quiet for later lyric overlay. No living cats until specifically requested for final scene. 
+
+01_雨の目覚め.png
+Extreme wide establishing shot. Tiny robot cat curled on wet pavement, eyes just opening, beneath towering glass city and rusted pipes. Rain reflections, loneliness.
+
+02_胸の痛み.png
+Intimate side medium closeup cat sitting alone, head bent toward faint glowing chest, one metal paw held near chest. Puddles behind.
+
+03_ネジに残るぬくもり.png
+Macro chest gears and weathered screws, a tiny golden light inside, rain droplets sharp, distant warm memory dissolving into abstract glitch bokeh, no text.
+
+04_帰っておいで.png
+Over shoulder cat looking down empty alley toward distant warm doorway, its light fragmenting like a fading memory. No person visible. Long deep perspective.
+
+05_忘却の歯車.png
+Close profile of head and exposed neck clockwork, rain on silver cheek, reflected fragmented light in amber eye. Melancholy mechanical passage of time.
+
+06_消えない光.png
+Cat under dark ruined stairwell, curled protectively around glowing chest. Amber light illuminates face and paws in darkness, gentle fragile hope.
+
+07_夢を見るのか.png
+Wide reflective shot cat at window of abandoned apartment, cold city outside mirrored in glass, faint warm empty room beyond. Longing.
+
+08_ここで鳴く.png
+Low angle medium shot robot cat raises face and slightly opens mouth in silent cry beneath rain, distant towering neon city. Sad not fierce.
+
+09_感情の灯り.png
+Three quarter close face and chest, amber glow strengthens through broken chest plates, reflected in rain droplets, soft cyan circuit-shaped reflections on pavement.
+
+10_想う理由.png
+High angle cat tiny beside discarded mechanical parts, looking toward small amber reflection on rainwater, tender dignity amid abandonment.
+
+11_忘れものの墓場.png
+Very wide scrapyard mountains of dead machinery under full moon, robot cat foreground silhouette with faint amber eye, cold mist, no other active creatures.
+
+12_歩き出す.png
+Ground level lateral tracking composition, robot cat carefully steps away from scrap heap over wet rubble, damaged leg but determined subdued posture.
+
+13_星をなぞる足.png
+Close ground view worn segmented paws touching puddle reflecting tiny stars; cat head visible above raised toward opening in clouds. Poetic scale.
+
+14_戻れない道.png
+Rear wide shot cat on abandoned elevated walkway leading toward distant dark doorway, immense empty city and cables, rain trailing, irreversible journey.
+
+15_軋む体.png
+Close side shot struggling robot cat climbing a low broken step, worn gears and slipping metal paw, face resolute exhausted, rain beads.
+
+16_残したいもの.png
+Cat rests against rusted wall, chest barely glowing but a warm glint reflected in amber eye. Abstract broken luminous circuit fragments in background, no readable UI.
+
+17_愛のかけら.png
+Quiet frontal medium closeup cat reflected in cracked shop window, fractured reflections surround single amber chest glow, tender unanswered gaze.
+
+18_涙のように.png
+Extreme close portrait silver cheek and amber eye, a single rain droplet tracking like a tear over damaged cheek seam, golden light caught in water. Not human tears.
+
+19_答えのない空.png
+Extreme wide rooftop robot cat small under immense clouded night sky, mouth slightly open in faint cry. Empty antenna silhouettes, silence, distant city.
+
+20_ここにいる.png
+Eye level close shot crouched cat on wet roof, head barely lifted, weak amber eyes and chest, vast blurred cold skyline, intimate exhausted presence.
+
+21_止まる日.png
+Robot cat lying tired beneath sheltered alley awning, rain beyond shelter, amber eye growing dim, soft memories as dissolving warm bokeh, no other animal.
+
+22_最後のログ.png
+Intimate closeup chest core with last tiny amber pulse reflected in cat's lowered face, dark mechanical body, feeling of cherished memory, no writing or literal name.
+
+23_ぬくもりの夢.png
+Dream image same robot cat eyes gently closed, an indistinct warm translucent human hand softly resting on metal head, only hand visible, golden haze and cool rainy background. Touch is dream.
+
+24_確かにいた.png
+Dream fading back to rainy shelter, robot cat curled alone, small amber reflection in puddle and paw traces behind, bittersweet stillness. No person.
+
+25_最後の声.png
+Close low eye level robot cat lying peacefully on side beneath shelter, mouth just softly parted, amber eye almost extinguished, last warm pinpoint in chest, blue predawn. No living cat yet.
+
+26_消えなかった想い.png
+Final scene emotional resolution. Same robot cat lying peacefully still beneath alley shelter, eyes closed chest almost dark. An ordinary living black-and-white tuxedo cat with distinct symmetrical black split cap and inverted white V blaze, white muzzle chest paws, soft natural fur, nestles tightly beside robot and rests forehead against its silver head. Two cats clearly visible. Medium wide intimate composition, blue predawn rainy cyberpunk background, faint warm dawn rim light, quiet profound sorrow and companionship, no humans. Hold shot ending.
+
+サムネイル共通
+Use case: ads-marketing. Finished music video thumbnail. Preserve reference robot cat identity exactly, scratched silver face, amber eyes and chest light, dark segmented metal body. Very sad cinematic cyberpunk rain illustration with blue cyan violet city and warm amber light. One robot cat only, no living cat. Large expressive face on right/bottom, clear dark space for title. Render exact Japanese title '機械仕掛けの猫 | 猫の歌', typographic hierarchy: huge main title 機械仕掛けの猫, smaller subtitle | 猫の歌. Elegant bold highly legible warm ivory Japanese serif typography, all letters complete within margins, no other text no watermark. 
+横長：16:9 landscape
+縦型：4:5 portrait

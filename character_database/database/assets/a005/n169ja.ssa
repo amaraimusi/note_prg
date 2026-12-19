@@ -1,0 +1,49 @@
+[Script Info]
+Title:
+Original Script:
+Original Translation:
+Original Editing:
+Original Timing:
+Synch Point:
+Script Updated By:
+Update Details:
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+PlayDepth:
+Timer: 100.0000
+WrapStyle:
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,30,&H00ffffff,&H0000ffff,&H00000000,&H00000000,0,0,0,0,100,100,0,0.00,1,2,2,2,30,30,10,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.00,0:00:14.28,Default,,0000,0000,0000,,ゆら〜り　ゆら〜り ...
+Dialogue: 0,0:00:14.28,0:00:19.48,Default,,0000,0000,0000,,波にのって　one love\N南の海から　deepなgroove
+Dialogue: 0,0:00:19.48,0:00:23.08,Default,,0000,0000,0000,,ダイオウイカ　登場
+Dialogue: 0,0:00:23.08,0:00:29.08,Default,,0000,0000,0000,,太陽しずんで　海はネオン\N月のライトが　ゆれるmotion
+Dialogue: 0,0:00:29.08,0:00:35.11,Default,,0000,0000,0000,,ココナツの風と　潮のvibration\N深海まで届く　island vibration
+Dialogue: 0,0:00:35.11,0:00:40.10,Default,,0000,0000,0000,,長い腕で　ふわっとスウィング\Nクラゲのランプで　night cruisingvibration
+Dialogue: 0,0:00:40.10,0:00:45.14,Default,,0000,0000,0000,,暗いなんて　no no no\Nここはオレの　paradise zone
+Dialogue: 0,0:00:45.14,0:00:51.08,Default,,0000,0000,0000,,南の大王　ダイオウイカ\Nゆらゆらrideする　このリズム
+Dialogue: 0,0:00:51.08,0:00:56.31,Default,,0000,0000,0000,,darkな海でも　feeling irie\N心はずっと　トロピカル
+Dialogue: 0,0:00:56.31,0:01:01.81,Default,,0000,0000,0000,,南の大王　ダイオウイカ\Nフラみたいに　slowにdance
+Dialogue: 0,0:01:01.81,0:01:07.65,Default,,0000,0000,0000,,深海grooveで　all right\N波にまかせて　take it easy
+Dialogue: 0,0:01:07.65,0:01:12.91,Default,,0000,0000,0000,,クジラのベースに　のってくflow\Nイルカのコーラス　響くよso
+Dialogue: 0,0:01:12.91,0:01:18.18,Default,,0000,0000,0000,,サメも今日は　chillなmode\N争いなんて　leave it go
+Dialogue: 0,0:01:18.18,0:01:23.61,Default,,0000,0000,0000,,サンゴの街で　light it up\N貝のビートで　shake it up
+Dialogue: 0,0:01:23.61,0:01:29.18,Default,,0000,0000,0000,,どこにいても　感じるlove\N海の奥でも　enough is enough
+Dialogue: 0,0:01:29.18,0:01:34.61,Default,,0000,0000,0000,,人は言う　「深いとこはdark」\Nでもそれだけじゃないよheart
+Dialogue: 0,0:01:34.61,0:01:40.44,Default,,0000,0000,0000,,光なくても　感じるspark\Nゆっくり生きる　それがart
+Dialogue: 0,0:01:40.44,0:01:45.91,Default,,0000,0000,0000,,南の大王　ダイオウイカ\Nゆらゆらrideする　このリズム
+Dialogue: 0,0:01:45.91,0:01:51.31,Default,,0000,0000,0000,,blueな闇でも　smile again\N全部つながる　one big ocean
+Dialogue: 0,0:01:51.31,0:01:56.84,Default,,0000,0000,0000,,南の大王　ダイオウイカ\N流れるままに　slowなlife
+Dialogue: 0,0:01:56.84,0:02:02.18,Default,,0000,0000,0000,,深海でも　irie vibe\N心はずっと　freeなまま
+Dialogue: 0,0:02:03.50,0:02:08.11,Default,,0000,0000,0000,,ゆら〜り　ゆら〜り\N波にとけて　good night
+Dialogue: 0,0:02:08.11,0:02:14.20,Default,,0000,0000,0000,,南の王は　また眠る\N次のビートで　また会おう
+Dialogue: 0,0:02:24.00,0:02:44.00,Default,,0000,0000,0000,,ゆら〜り　ゆら〜り...
+Dialogue: 0,0:02:44.00,0:02:49.04,Default,,0000,0000,0000,,波にのって　one love\N南の王は　また眠る
+Dialogue: 0,0:02:49.04,0:02:52.64,Default,,0000,0000,0000,,次のビートで また会おう

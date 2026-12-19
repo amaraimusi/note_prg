@@ -1,0 +1,60 @@
+制作方法：内蔵 image_gen（CLI/API不使用）
+参考画像：E:\backup_kenji\mov\amaraimusi_no_utabako\a007\登場キャラクター\カエル紳士.png
+
+共通プロンプト：
+Use case: illustration-story. Create a polished music video illustration in EXACT 16:9 landscape (1536x864 or 2048x1152). Reference image is the canonical character and visual style: handsome adult green frog gentleman, golden amber eyes, cream lower face, black fedora with pale band, black tailcoat, open-collar white shirt, black trousers with pale side stripe, white socks, glossy black shoes. Match his identity and detailed hand-drawn anime / ink and painterly cinematic illustration, navy rainy vintage European town, warm golden streetlamps, silver reflections. One coherent scene, no panels, NO text, no letters, no watermark. Cool, joyful graceful dance mood. Keep main action clear and leave a little calm lower space for later lyrics. 
+
+01_雨の街角
+Wide establishing view of the quiet rainy cobblestone street. Fine first raindrops and silver puddles, warm lamps recede to a clocktower. The frog gentleman is full body, relatively small at right, about to enter the street.
+
+02_帽子を上げて
+Medium full-body view of frog tipping his fedora with one hand, warm confident smile, taking his first elegant walking dance step. Eye-level, golden lamp behind him.
+
+03_雨のリズム
+Dramatic low close-up of his black dance shoes and white socks and striped black trousers tapping a shallow puddle, tiny jewel-like raindrops and crisp splashes, concentric ripples. Upper body outside frame intentionally.
+
+04_水たまりの歌
+High angle full-body shot of frog making a small toe tap beside a puddle; puddle reflects his smiling face and lamp, ripples visually echo musical rhythm without any musical-note symbols.
+
+05_踊りましょう
+Wide full-body dance shot frog rotating gracefully on one toe, tailcoat sweeping in a circular arc, arms balanced, circular trail of water droplets. Show complete hat and shoes.
+
+06_雨のショー
+Heroic wide low-angle full-body shot frog performing a joyful theatrical tap dance with arms open, streetlamp acts as spotlight, fan-shaped splash at his shoe. Energetic rain-show climax.
+
+07_びしょぬれの燕尾服
+Medium three-quarter portrait frog smiling unconcernedly in the rain, wet black tailcoat and hat sparkling with droplets, one palm extended to catch a drop, lifted knee suggests light step. Warm expressive golden eyes.
+
+08_軽やかなタップ
+IMPORTANT: reference for identity and rendering style ONLY; invent requested NEW camera angle and pose, do not copy reference composition. Side-view full-body frog in nimble heel-toe step moving left to right, one heel raised, other shoe touching puddle. Delicate small splashes, swinging coat, rain streaks and amber windows.
+
+09_街灯のステージ
+IMPORTANT: reference for identity and rendering style ONLY; invent requested NEW camera angle and pose, do not copy reference composition. Symmetric wide view, solitary ornate streetlamp and pool of gold light, frog full body chest proudly raised dancing directly in light, dark navy street around it becomes natural stage.
+
+10_くるりと回る
+IMPORTANT: reference for identity and rendering style ONLY; invent requested NEW camera angle and pose, do not copy reference composition. Dynamic overhead diagonal full-body frog mid-pirouette looking upward, hat held secure, spiraling coat, circular silver ripples and gold lamp reflections underfoot. Clearly different angle from earlier spin.
+
+11_ミッドナイトダンス
+IMPORTANT: reference for identity and rendering style ONLY; invent requested NEW camera angle and pose, do not copy reference composition. Wide full-body side-front view frog in exuberant long sliding dance step, one arm forward one behind, broad sweeping splash, glowing rainy town windows frame scene, delighted open-mouth singing expression.
+
+12_雨のビッグバンド
+IMPORTANT: reference for identity and rendering style ONLY; invent requested NEW camera angle and pose, do not copy reference composition. Wide dramatic frog dancing through a dense curtain of rain on one side of street transitioning to soft delicate rain in lamplight on other side, rhythmic bright splash patterns feel orchestral; no literal band or extra characters.
+
+13_月を越えるジャンプ
+IMPORTANT: reference for identity and rendering style ONLY; invent requested NEW camera angle and pose, do not copy reference composition. Spectacular low-angle wide shot frog in graceful airborne dance leap silhouetted partly against large luminous moon breaking through clouds, a distant fine lightning bolt, rain droplets trailing shoes, rooftops below. Keep recognizable green face and complete body, joyful not frightening.
+
+14_もう一歩
+IMPORTANT: reference for identity and rendering style ONLY; invent requested NEW camera angle and pose, do not copy reference composition. Low medium-wide full-body view frog landing into precise forward tap step, confident face under fedora, one hand stretched for balance, chain of small ripples behind his shoes, rain easing.
+
+15_光る石だたみとおじぎ
+IMPORTANT: reference for identity and rendering style ONLY; invent requested NEW camera angle and pose, do not copy reference composition. Wide full-body closing bow on luminous wet cobblestones. Frog bends elegantly toward viewer holding removed fedora outward, small polite smile, warm lamps and silver-gold reflections shine like a ballroom. Show bare frog head matching reference features.
+
+16_雨の向こうへ
+IMPORTANT: reference for identity and rendering style ONLY; invent requested NEW camera angle and pose, do not copy reference composition. Poetic very wide rear three-quarter view frog in fedora dancing away down quiet rainy little town street toward soft mist, one heel lifted and arm waving goodbye, small figure, warm windows, blue midnight, silver winding reflections, gentle peaceful ending.
+
+サムネイル16:9
+Use case: ads-marketing. Create finished music video cover thumbnail. Reference is canonical frog gentleman and detailed anime ink/painterly illustration style. Same green face, amber eyes, black fedora with pale band, black tailcoat, white open-collar shirt, striped trousers and glossy black shoes. Cool joyful midnight dance in rainy vintage European street, rich navy and warm gold lighting, silver splashes. Clear strong focal face, polished professional music cover design. Include exact perfectly readable text: large main title 'Tap Tap Rain'; smaller Japanese subtitle 'カエル紳士の' then 'ミッドナイトダンスの歌'. Beautiful bold cream/gold title lettering with dark outline and intentional spacious hierarchy, no other words, no watermark. Text must never overlap face. EXACT 16:9 landscape canvas. Large charismatic frog dancing and tipping hat on right half, splash below; title on left half with calmer dark navy background, large title arranged two lines Tap Tap / Rain. Keep all text inside safe margins.
+
+サムネイル4:5
+Use case: ads-marketing. Create finished music video cover thumbnail. Reference is canonical frog gentleman and detailed anime ink/painterly illustration style. Same green face, amber eyes, black fedora with pale band, black tailcoat, white open-collar shirt, striped trousers and glossy black shoes. Cool joyful midnight dance in rainy vintage European street, rich navy and warm gold lighting, silver splashes. Clear strong focal face, polished professional music cover design. Include exact perfectly readable text: large main title 'Tap Tap Rain'; smaller Japanese subtitle 'カエル紳士の' then 'ミッドナイトダンスの歌'. Beautiful bold cream/gold title lettering with dark outline and intentional spacious hierarchy, no other words, no watermark. Text must never overlap face. EXACT 4:5 portrait canvas, requested output 1024x1280. Compose specifically for portrait cover: large title at top 'Tap Tap Rain', frog face and elegant dancing body central, Japanese subtitle at bottom within safe margins, rainy street and lamp frame figure. Do not output landscape; width is 80 percent of height.
+

@@ -1,0 +1,12 @@
+﻿a062 データベース反映用パッケージ
+EドライブはChatGPTの書き込み許可範囲外のため、元DBは変更していません。
+推奨：このZIPを任意の場所に解凍し、PowerShellで以下を実行してください。
+
+cd C:\Users\user\git\cgwork\work\character_database
+python catalog.py backup
+python catalog.py import "<解凍したフォルダ>\work\a062.json"
+python catalog.py web
+
+既存の制作元画像から登録先へコピーされ、Eドライブ上の現行DBへ反映されます。
+catalog.sqlite3は反映済みのスナップショットです。以後のDB変更がある場合は置き換えず、上記のimportを使用してください。
+assets/a062には登録用の新規画像・制作資料が含まれます。
